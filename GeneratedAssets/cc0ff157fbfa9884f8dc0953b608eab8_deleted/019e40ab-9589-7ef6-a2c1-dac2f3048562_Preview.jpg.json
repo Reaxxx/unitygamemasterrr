@@ -1,0 +1,12 @@
+{
+    "asset": "cc0ff157fbfa9884f8dc0953b608eab8",
+    "fileName": "019e40ab-9589-7ef6-a2c1-dac2f3048562_Preview.jpg",
+    "prompt": "Realistic dark wood texture for a rod, subtle grain, polished but historical look. Dark mahogany or walnut finish.",
+    "negativePrompt": "",
+    "model": "realistic-textures-3-0",
+    "modelName": "Realistic Textures 3.0",
+    "customSeed": 423118271,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation"
+}

@@ -1,0 +1,23 @@
+{
+    "asset": "ad1a78be872e88e46b8a96db87f1e4ac",
+    "fileName": "019e4139-05b0-79d2-a204-55b50ee4ebaa.glb",
+    "prompt": "Ottoman seal stamp set, engraved brass seals, wood handles, wax pieces, museum quality, realistic PBR.",
+    "negativePrompt": "",
+    "model": "model3d-tripo-p1",
+    "modelName": "Tripo P1",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation",
+    "promptImageReferenceGuid": "674d5c84b9cea124287707909f6df4ea",
+    "modelReferenceGuid": "",
+    "multiviewFrontGuid": "",
+    "multiviewBackGuid": "",
+    "multiviewLeftGuid": "",
+    "multiviewRightGuid": "",
+    "multiviewTopGuid": "",
+    "multiviewBottomGuid": "",
+    "multiviewLeftFrontGuid": "",
+    "multiviewRightFrontGuid": "",
+    "faceLimit": -1
+}

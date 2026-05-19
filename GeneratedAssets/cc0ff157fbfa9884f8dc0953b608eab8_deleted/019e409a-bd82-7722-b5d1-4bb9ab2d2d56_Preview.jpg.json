@@ -1,0 +1,12 @@
+{
+    "asset": "cc0ff157fbfa9884f8dc0953b608eab8",
+    "fileName": "019e409a-bd82-7722-b5d1-4bb9ab2d2d56_Preview.jpg",
+    "prompt": "Realistic dark wood texture for a rod, subtle grain, polished but historical look. Match the wood in the reference image.",
+    "negativePrompt": "",
+    "model": "realistic-textures-3-0",
+    "modelName": "Realistic Textures 3.0",
+    "customSeed": 1793152159,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation"
+}

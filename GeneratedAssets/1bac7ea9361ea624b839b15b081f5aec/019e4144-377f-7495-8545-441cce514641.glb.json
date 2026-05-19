@@ -1,0 +1,23 @@
+{
+    "asset": "1bac7ea9361ea624b839b15b081f5aec",
+    "fileName": "019e4144-377f-7495-8545-441cce514641.glb",
+    "prompt": "Small ornate Ottoman compass, engraved brass case, museum quality, realistic PBR.",
+    "negativePrompt": "",
+    "model": "model3d-tripo-p1",
+    "modelName": "Tripo P1",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation",
+    "promptImageReferenceGuid": "bc958fce4273fdf4c84b245a0a3f6713",
+    "modelReferenceGuid": "",
+    "multiviewFrontGuid": "",
+    "multiviewBackGuid": "",
+    "multiviewLeftGuid": "",
+    "multiviewRightGuid": "",
+    "multiviewTopGuid": "",
+    "multiviewBottomGuid": "",
+    "multiviewLeftFrontGuid": "",
+    "multiviewRightFrontGuid": "",
+    "faceLimit": -1
+}

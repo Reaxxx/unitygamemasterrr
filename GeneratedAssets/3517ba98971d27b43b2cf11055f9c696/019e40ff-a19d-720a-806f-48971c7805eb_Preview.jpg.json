@@ -1,0 +1,12 @@
+{
+    "asset": "3517ba98971d27b43b2cf11055f9c696",
+    "fileName": "019e40ff-a19d-720a-806f-48971c7805eb_Preview.jpg",
+    "prompt": "Luxury gold silk threads texture for a tassel, historical museum quality. Fine weave, metallic sheen. PBR maps.",
+    "negativePrompt": "",
+    "model": "realistic-textures-3-0",
+    "modelName": "Realistic Textures 3.0",
+    "customSeed": 2035937287,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation"
+}

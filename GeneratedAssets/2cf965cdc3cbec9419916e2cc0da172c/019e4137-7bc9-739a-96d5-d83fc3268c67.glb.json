@@ -1,0 +1,23 @@
+{
+    "asset": "2cf965cdc3cbec9419916e2cc0da172c",
+    "fileName": "019e4137-7bc9-739a-96d5-d83fc3268c67.glb",
+    "prompt": "Small decorative Ottoman jewelry box, dark carved wood, brass edges, gemstone inlays, museum quality, realistic PBR.",
+    "negativePrompt": "",
+    "model": "model3d-tripo-p1",
+    "modelName": "Tripo P1",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation",
+    "promptImageReferenceGuid": "7feb5792de7814f41ab0267dc940693d",
+    "modelReferenceGuid": "",
+    "multiviewFrontGuid": "",
+    "multiviewBackGuid": "",
+    "multiviewLeftGuid": "",
+    "multiviewRightGuid": "",
+    "multiviewTopGuid": "",
+    "multiviewBottomGuid": "",
+    "multiviewLeftFrontGuid": "",
+    "multiviewRightFrontGuid": "",
+    "faceLimit": -1
+}

@@ -1,0 +1,12 @@
+{
+    "asset": "fc060b25fffe63c438e315725dfd7ffc",
+    "fileName": "019e409e-f964-74d9-8e94-8318e57a74e9_Preview.jpg",
+    "prompt": "Realistic gold silk tassel (püskül) material, luxury historical look, gold threads. Match the tassel at the bottom of the reference image.",
+    "negativePrompt": "",
+    "model": "realistic-textures-3-0",
+    "modelName": "Realistic Textures 3.0",
+    "customSeed": 1661572989,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation"
+}

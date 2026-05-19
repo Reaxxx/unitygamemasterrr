@@ -1,0 +1,23 @@
+{
+    "asset": "989685cab42caa84b89b9e5fe0199344",
+    "fileName": "019e40b2-8e97-7f62-a37f-07f4ca7bc2be.glb",
+    "prompt": "Realistic gold silk tassel 3D model, luxury historical style. High quality mesh and PBR material.",
+    "negativePrompt": "",
+    "model": "model3d-tripo-p1",
+    "modelName": "Tripo P1",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation",
+    "promptImageReferenceGuid": "30ebf6aa7a2a78849ae26d22cb574cac",
+    "modelReferenceGuid": "",
+    "multiviewFrontGuid": "",
+    "multiviewBackGuid": "",
+    "multiviewLeftGuid": "",
+    "multiviewRightGuid": "",
+    "multiviewTopGuid": "",
+    "multiviewBottomGuid": "",
+    "multiviewLeftFrontGuid": "",
+    "multiviewRightFrontGuid": "",
+    "faceLimit": -1
+}

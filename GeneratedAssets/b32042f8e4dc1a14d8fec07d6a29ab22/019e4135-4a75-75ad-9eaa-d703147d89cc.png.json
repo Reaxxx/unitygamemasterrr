@@ -1,0 +1,38 @@
+{
+    "asset": "b32042f8e4dc1a14d8fec07d6a29ab22",
+    "fileName": "019e4135-4a75-75ad-9eaa-d703147d89cc.png",
+    "prompt": "Miniature antique navigation globe, dark wood stand with ornate carvings, aged yellowed map texture, brass axis, small tabletop size, museum quality, realistic style, isolated on a solid gray background.",
+    "negativePrompt": "",
+    "model": "flux-2-dev",
+    "modelName": "Flux 2 (Dev)",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelatePixelGridSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": [
+            {
+                "doodleReferenceType": 7,
+                "doodle": [],
+                "label": "Image",
+                "strength": 0.25,
+                "invertStrength": false,
+                "assetReferenceGuid": "c47c261004b6a254b9c80e0138a7309f",
+                "unlabeledIndex": -1
+            }
+        ]
+    },
+    "upscaleFactor": 0,
+    "dimensions": {
+        "width": 1024,
+        "height": 1024
+    },
+    "spriteSheet": false,
+    "duration": 0.0
+}

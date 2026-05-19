@@ -1,0 +1,38 @@
+{
+    "asset": "5cae8de4d0cbf5e459119f9b3b78506c",
+    "fileName": "019e4108-9b53-7f3e-8533-fa70e99a2b4b.png",
+    "prompt": "Premium Ottoman museum banner design, single large centered gold tughra calligraphy, gold crescent moon with star below it, rich burgundy velvet fabric background, ornate gold embroidery border along the edges. The design must be a SINGLE vertical unit, NO REPETITION. Perfectly centered, historical museum quality. Matching provided reference style.",
+    "negativePrompt": "",
+    "model": "flux-2-dev",
+    "modelName": "Flux 2 (Dev)",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelatePixelGridSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": [
+            {
+                "doodleReferenceType": 7,
+                "doodle": [],
+                "label": "Image",
+                "strength": 0.25,
+                "invertStrength": false,
+                "assetReferenceGuid": "64cbcaac177dfa947bae382ca55e98c3",
+                "unlabeledIndex": -1
+            }
+        ]
+    },
+    "upscaleFactor": 0,
+    "dimensions": {
+        "width": 1024,
+        "height": 2048
+    },
+    "spriteSheet": false,
+    "duration": 0.0
+}

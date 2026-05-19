@@ -1,0 +1,28 @@
+{
+    "asset": "89703b4929107e748bc82f2d6b0a2732",
+    "fileName": "019e4134-9cab-74b9-b51c-aa55bfd4463c.png",
+    "prompt": "Small ceramic ink bottle set, blue and white Iznik style ceramic with gold ornamentation, Ottoman calligraphy style, realistic glass and ceramic materials, museum display, isolated on a solid gray background.",
+    "negativePrompt": "",
+    "model": "flux-2-dev",
+    "modelName": "Flux 2 (Dev)",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelatePixelGridSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0,
+    "dimensions": {
+        "width": 1024,
+        "height": 1024
+    },
+    "spriteSheet": false,
+    "duration": 0.0
+}

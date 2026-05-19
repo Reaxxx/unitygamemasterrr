@@ -1,0 +1,23 @@
+{
+    "asset": "5ced61fc9d36f3e4c991ea314a939c2d",
+    "fileName": "019e4137-6260-7e2f-914d-f956616d9b18.glb",
+    "prompt": "Ancient Ottoman scroll bundle, rolled aged parchment, red silk fabric, wax seal, museum quality, realistic PBR.",
+    "negativePrompt": "",
+    "model": "model3d-tripo-p1",
+    "modelName": "Tripo P1",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation",
+    "promptImageReferenceGuid": "34954faaed901484cac9d7deb3e22344",
+    "modelReferenceGuid": "",
+    "multiviewFrontGuid": "",
+    "multiviewBackGuid": "",
+    "multiviewLeftGuid": "",
+    "multiviewRightGuid": "",
+    "multiviewTopGuid": "",
+    "multiviewBottomGuid": "",
+    "multiviewLeftFrontGuid": "",
+    "multiviewRightFrontGuid": "",
+    "faceLimit": -1
+}

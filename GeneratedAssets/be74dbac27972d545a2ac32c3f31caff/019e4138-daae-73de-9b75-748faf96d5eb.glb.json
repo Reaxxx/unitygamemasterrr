@@ -1,0 +1,23 @@
+{
+    "asset": "be74dbac27972d545a2ac32c3f31caff",
+    "fileName": "019e4138-daae-73de-9b75-748faf96d5eb.glb",
+    "prompt": "Miniature antique navigation globe, dark wood stand, aged map texture, museum quality, realistic PBR.",
+    "negativePrompt": "",
+    "model": "model3d-tripo-p1",
+    "modelName": "Tripo P1",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation",
+    "promptImageReferenceGuid": "b32042f8e4dc1a14d8fec07d6a29ab22",
+    "modelReferenceGuid": "",
+    "multiviewFrontGuid": "",
+    "multiviewBackGuid": "",
+    "multiviewLeftGuid": "",
+    "multiviewRightGuid": "",
+    "multiviewTopGuid": "",
+    "multiviewBottomGuid": "",
+    "multiviewLeftFrontGuid": "",
+    "multiviewRightFrontGuid": "",
+    "faceLimit": -1
+}

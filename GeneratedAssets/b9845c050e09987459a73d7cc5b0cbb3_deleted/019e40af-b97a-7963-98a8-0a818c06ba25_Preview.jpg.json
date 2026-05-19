@@ -1,0 +1,12 @@
+{
+    "asset": "b9845c050e09987459a73d7cc5b0cbb3",
+    "fileName": "019e40af-b97a-7963-98a8-0a818c06ba25_Preview.jpg",
+    "prompt": "Realistic polished steel metal texture, historical museum quality, subtle scratches. match the metal in the screenshot.",
+    "negativePrompt": "",
+    "model": "realistic-textures-3-0",
+    "modelName": "Realistic Textures 3.0",
+    "customSeed": 731899909,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation"
+}

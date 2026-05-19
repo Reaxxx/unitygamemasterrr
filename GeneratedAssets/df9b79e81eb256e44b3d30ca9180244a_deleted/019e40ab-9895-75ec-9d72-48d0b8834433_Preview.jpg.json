@@ -1,0 +1,12 @@
+{
+    "asset": "df9b79e81eb256e44b3d30ca9180244a",
+    "fileName": "019e40ab-9895-75ec-9d72-48d0b8834433_Preview.jpg",
+    "prompt": "Aged dark steel metal texture for hooks and chains, realistic scratches and metallic sheen. historical metal appearance.",
+    "negativePrompt": "",
+    "model": "realistic-textures-3-0",
+    "modelName": "Realistic Textures 3.0",
+    "customSeed": 654463588,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation"
+}

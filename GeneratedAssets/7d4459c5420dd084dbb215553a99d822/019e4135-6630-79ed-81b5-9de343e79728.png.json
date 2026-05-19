@@ -1,0 +1,28 @@
+{
+    "asset": "7d4459c5420dd084dbb215553a99d822",
+    "fileName": "019e4135-6630-79ed-81b5-9de343e79728.png",
+    "prompt": "Collection of miniature Ottoman perfume bottles, elegant colored glass (deep blue, red, green), gold caps with ornate details, reflective materials, small tabletop scale, museum display, isolated on a solid gray background.",
+    "negativePrompt": "",
+    "model": "flux-2-dev",
+    "modelName": "Flux 2 (Dev)",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelatePixelGridSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0,
+    "dimensions": {
+        "width": 1024,
+        "height": 1024
+    },
+    "spriteSheet": false,
+    "duration": 0.0
+}

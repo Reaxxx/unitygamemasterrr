@@ -1,0 +1,23 @@
+{
+    "asset": "8e877311d82fc544f941880ee5bf5d78",
+    "fileName": "019e4137-8f88-7bc6-858a-4f368e5c3f27.glb",
+    "prompt": "Small ceramic ink bottle set, blue and white Iznik style ceramic, gold accents, museum quality, realistic PBR.",
+    "negativePrompt": "",
+    "model": "model3d-tripo-p1",
+    "modelName": "Tripo P1",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation",
+    "promptImageReferenceGuid": "89703b4929107e748bc82f2d6b0a2732",
+    "modelReferenceGuid": "",
+    "multiviewFrontGuid": "",
+    "multiviewBackGuid": "",
+    "multiviewLeftGuid": "",
+    "multiviewRightGuid": "",
+    "multiviewTopGuid": "",
+    "multiviewBottomGuid": "",
+    "multiviewLeftFrontGuid": "",
+    "multiviewRightFrontGuid": "",
+    "faceLimit": -1
+}

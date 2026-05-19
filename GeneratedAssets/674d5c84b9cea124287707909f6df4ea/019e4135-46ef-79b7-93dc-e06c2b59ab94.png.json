@@ -1,0 +1,38 @@
+{
+    "asset": "674d5c84b9cea124287707909f6df4ea",
+    "fileName": "019e4135-46ef-79b7-93dc-e06c2b59ab94.png",
+    "prompt": "Ottoman seal stamp set, small engraved brass metal seals with wood handles, tiny red wax pieces nearby, rich brass material with fine engravings, museum artifact, realistic style, isolated on a solid gray background.",
+    "negativePrompt": "",
+    "model": "flux-2-dev",
+    "modelName": "Flux 2 (Dev)",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelatePixelGridSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": [
+            {
+                "doodleReferenceType": 7,
+                "doodle": [],
+                "label": "Image",
+                "strength": 0.25,
+                "invertStrength": false,
+                "assetReferenceGuid": "eb3413bd4d7b14748ac740e1bd2833e2",
+                "unlabeledIndex": -1
+            }
+        ]
+    },
+    "upscaleFactor": 0,
+    "dimensions": {
+        "width": 1024,
+        "height": 1024
+    },
+    "spriteSheet": false,
+    "duration": 0.0
+}

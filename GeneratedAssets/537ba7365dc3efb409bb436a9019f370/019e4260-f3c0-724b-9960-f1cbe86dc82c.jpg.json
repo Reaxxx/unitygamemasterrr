@@ -1,0 +1,28 @@
+{
+    "asset": "537ba7365dc3efb409bb436a9019f370",
+    "fileName": "019e4260-f3c0-724b-9960-f1cbe86dc82c.jpg",
+    "prompt": "Warm Ottoman night atmosphere, soft amber moonlight illuminating subtle clouds, dark blue night sky with smooth gradients, palace silhouette in far distance, hazy desert air, cinematic, lightweight, no sharp edges, high quality, VR optimized.",
+    "negativePrompt": "",
+    "model": "skybox-cinematic",
+    "modelName": "Cinematic",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelatePixelGridSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0,
+    "dimensions": {
+        "width": 1024,
+        "height": 1024
+    },
+    "spriteSheet": false,
+    "duration": 0.0
+}

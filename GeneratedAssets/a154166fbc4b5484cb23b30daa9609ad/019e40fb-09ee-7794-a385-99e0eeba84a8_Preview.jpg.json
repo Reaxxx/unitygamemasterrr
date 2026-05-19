@@ -1,0 +1,12 @@
+{
+    "asset": "a154166fbc4b5484cb23b30daa9609ad",
+    "fileName": "019e40fb-09ee-7794-a385-99e0eeba84a8_Preview.jpg",
+    "prompt": "Premium Ottoman museum banner material, high-resolution burgundy velvet fabric, realistic gold embroidery for the tughra calligraphy and decorative borders. Match the layout and style of the provided reference image exactly. Museum exhibit quality.",
+    "negativePrompt": "",
+    "model": "realistic-textures-3-0",
+    "modelName": "Realistic Textures 3.0",
+    "customSeed": 208872779,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation"
+}

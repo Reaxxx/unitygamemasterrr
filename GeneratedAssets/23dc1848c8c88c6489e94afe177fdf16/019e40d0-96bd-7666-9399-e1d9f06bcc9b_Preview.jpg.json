@@ -1,0 +1,12 @@
+{
+    "asset": "23dc1848c8c88c6489e94afe177fdf16",
+    "fileName": "019e40d0-96bd-7666-9399-e1d9f06bcc9b_Preview.jpg",
+    "prompt": "Historical Ottoman banner, burgundy velvet fabric with ornate gold calligraphy and borders. Premium museum exhibit look. Match reference image.",
+    "negativePrompt": "",
+    "model": "realistic-textures-3-0",
+    "modelName": "Realistic Textures 3.0",
+    "customSeed": 624547332,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation"
+}

@@ -1,0 +1,38 @@
+{
+    "asset": "bc958fce4273fdf4c84b245a0a3f6713",
+    "fileName": "019e4134-f4e6-72df-bbbd-637d70a101d5.png",
+    "prompt": "An ornate Ottoman compass, engraved brass case with intricate floral patterns, tiny moving needle, glass cover, museum quality, aged brass with slight wear, realistic PBR style, isolated on a solid gray background.",
+    "negativePrompt": "",
+    "model": "flux-2-dev",
+    "modelName": "Flux 2 (Dev)",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelatePixelGridSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": [
+            {
+                "doodleReferenceType": 7,
+                "doodle": [],
+                "label": "Image",
+                "strength": 0.25,
+                "invertStrength": false,
+                "assetReferenceGuid": "eb3413bd4d7b14748ac740e1bd2833e2",
+                "unlabeledIndex": -1
+            }
+        ]
+    },
+    "upscaleFactor": 0,
+    "dimensions": {
+        "width": 1024,
+        "height": 1024
+    },
+    "spriteSheet": false,
+    "duration": 0.0
+}

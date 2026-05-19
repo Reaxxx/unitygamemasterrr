@@ -1,0 +1,28 @@
+{
+    "asset": "1c908e4936df4cd42ba4607f0546ed29",
+    "fileName": "019e4263-5c63-7516-9189-68b6f022e862.jpg",
+    "prompt": "Deep midnight Ottoman atmosphere, dark navy blue night sky with subtle gradients, soft golden moon glow on horizon, very few hazy clouds, cinematic, clean, smooth, VR optimized, high resolution, no bright sun, silent and calm.",
+    "negativePrompt": "",
+    "model": "skybox-cinematic",
+    "modelName": "Cinematic",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelatePixelGridSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0,
+    "dimensions": {
+        "width": 1024,
+        "height": 1024
+    },
+    "spriteSheet": false,
+    "duration": 0.0
+}
